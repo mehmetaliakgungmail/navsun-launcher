@@ -505,3 +505,4 @@ public static class GuideView extends View {
         }
     }
 }
+}
